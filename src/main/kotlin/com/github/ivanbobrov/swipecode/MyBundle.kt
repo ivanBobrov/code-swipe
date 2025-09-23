@@ -1,4 +1,4 @@
-package com.github.ivanbobrov.codeswipe
+package com.github.ivanbobrov.swipecode
 
 import com.intellij.DynamicBundle
 import org.jetbrains.annotations.NonNls

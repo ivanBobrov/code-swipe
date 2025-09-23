@@ -1,6 +1,6 @@
 <!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
 <idea-plugin>
-    <id>com.github.ivanbobrov.codeswipe</id>
+    <id>com.github.ivanbobrov.swipecode</id>
     <name>code-swipe</name>
     <vendor>ivanbobrov</vendor>
 
@@ -9,7 +9,7 @@
     <resource-bundle>messages.MyBundle</resource-bundle>
 
     <extensions defaultExtensionNs="com.intellij">
-        <toolWindow factoryClass="com.github.ivanbobrov.codeswipe.toolWindow.MyToolWindowFactory" id="MyToolWindow"/>
-        <postStartupActivity implementation="com.github.ivanbobrov.codeswipe.startup.MyProjectActivity" />
+        <toolWindow factoryClass="com.github.ivanbobrov.swipecode.toolWindow.MyToolWindowFactory" id="MyToolWindow"/>
+        <postStartupActivity implementation="com.github.ivanbobrov.swipecode.startup.MyProjectActivity" />
     </extensions>
 </idea-plugin>

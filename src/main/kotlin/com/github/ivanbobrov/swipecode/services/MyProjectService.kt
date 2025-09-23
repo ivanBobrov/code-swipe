@@ -1,9 +1,9 @@
-package com.github.ivanbobrov.codeswipe.services
+package com.github.ivanbobrov.swipecode.services
 
 import com.intellij.openapi.components.Service
 import com.intellij.openapi.diagnostic.thisLogger
 import com.intellij.openapi.project.Project
-import com.github.ivanbobrov.codeswipe.MyBundle
+import com.github.ivanbobrov.swipecode.MyBundle
 
 @Service(Service.Level.PROJECT)
 class MyProjectService(project: Project) {

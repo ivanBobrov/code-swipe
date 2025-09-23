@@ -1,4 +1,4 @@
-package com.github.ivanbobrov.codeswipe.startup
+package com.github.ivanbobrov.swipecode.startup
 
 import com.intellij.openapi.diagnostic.thisLogger
 import com.intellij.openapi.project.Project

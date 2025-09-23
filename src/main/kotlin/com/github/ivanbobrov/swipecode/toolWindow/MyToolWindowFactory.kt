@@ -1,4 +1,4 @@
-package com.github.ivanbobrov.codeswipe.toolWindow
+package com.github.ivanbobrov.swipecode.toolWindow
 
 import com.intellij.openapi.components.service
 import com.intellij.openapi.diagnostic.thisLogger
@@ -8,8 +8,8 @@ import com.intellij.openapi.wm.ToolWindowFactory
 import com.intellij.ui.components.JBLabel
 import com.intellij.ui.components.JBPanel
 import com.intellij.ui.content.ContentFactory
-import com.github.ivanbobrov.codeswipe.MyBundle
-import com.github.ivanbobrov.codeswipe.services.MyProjectService
+import com.github.ivanbobrov.swipecode.MyBundle
+import com.github.ivanbobrov.swipecode.services.MyProjectService
 import javax.swing.JButton
 
 
